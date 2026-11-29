@@ -26,7 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
 
-        <header>
+        <header className="border p-3">
           <nav className="flex gap-4">
             <Link href={'/'}>Home</Link>
             <Link href={'/products'}>Products</Link>
