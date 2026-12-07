@@ -6,7 +6,7 @@ export default function CommonAdminDashBoard({children} : {children : ReactNode}
   return (
     <div>
         <div className="flex">
-            <aside className="w-64 p-4 border-r">
+        <aside className="w-64 p-4 border-r">
                 <h2>DashBoard</h2>
                 <nav>
                     <ul>
